@@ -1,7 +1,8 @@
-dlib~=19.19.0
-opencv-python~=4.2.0.34
-torchvision~=0.6.0
-torch~=1.5.0
-numpy~=1.18.4
-imutils~=0.5.3
-pillow~=7.1.2
+dlib-bin==20.0.0
+opencv-python==4.7.0.72
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+numpy==1.26.4
+imutils==0.5.4
+pillow==10.3.0
